@@ -1,0 +1,35 @@
+React UI Frameworks
+===================
+
+This starter kit includes examples of several React UI frameworks.
+
+To deploy each of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
+
+
+[Material-UI](https://material-ui.com "Material-UI")
+----------------------------------------------------
+
+### Theme: Paperbase
+
+https://themes.material-ui.com/themes/paperbase/
+
+`$ git checkout framework/mui/paperbase-eb`
+
+[Live Preview](http://ebrubyapp-env-paperbase.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Paperbase")
+
+
+### Theme: Onepirate
+
+https://themes.material-ui.com/themes/onepirate/
+
+`$ git checkout framework/mui/onepirate`
+
+[Live Preview](http://ebrubyapp-env-onepirate.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Onepirate")
+
+
+[Grommet](https://v2.grommet.io "Grommet")
+----------------------------------------------------
+
+`$ git checkout framework/grommet`
+
+[Live Preview](http://ebrubyapp-env-grommet.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Grommet")
