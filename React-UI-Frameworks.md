@@ -3,7 +3,7 @@ React UI Frameworks
 
 This starter kit includes examples of several React UI frameworks.
 
-To deploy each of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
+To deploy any one of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
 
 
 [Material-UI](https://material-ui.com "Material-UI")
