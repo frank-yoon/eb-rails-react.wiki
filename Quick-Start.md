@@ -2,6 +2,11 @@ Quick Start
 ===========
 
 
+
+Create a project
+----------------
+
+
 ### Clone this repo
 
 `$ git clone https://github.com/frank-yoon/eb-rails-react.git`
@@ -20,6 +25,11 @@ Quick Start
 ### Start up the Rails web server
 
 `$ rails server`
+
+
+
+Deploy to AWS Elastic Beanstalk
+-------------------------------
 
 
 ### Create credentials
