@@ -14,7 +14,7 @@ Quick Start
 
 ### Check out the latest release.
 
-`$ git checkout release/1`
+`$ git checkout release/v1`
 
 
 ### Start up the Rails web server
