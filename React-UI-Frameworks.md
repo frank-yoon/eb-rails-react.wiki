@@ -22,7 +22,7 @@ https://themes.material-ui.com/themes/paperbase/
 
 https://themes.material-ui.com/themes/onepirate/
 
-`$ git checkout framework/mui/onepirate`
+`$ git checkout framework/mui/onepirate-rails-eb`
 
 [Live Preview](http://ebrubyapp-env-onepirate.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Onepirate")
 
