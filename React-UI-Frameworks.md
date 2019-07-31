@@ -9,10 +9,12 @@ Example:
 
 ```
 $ git checkout framework/mui/onepirate-rails-eb
+$ git branch feature/myApp
+$ git checkout feature/myApp
 $ git merge release/v1
 ```
 
-Resolve any merge conflicts.
+Resolve any merge conflicts, commit the changes, bundle the source, and deploy to AWS Elastic Beanstalk.
 
 
 [Material-UI](https://material-ui.com "Material-UI")
