@@ -49,8 +49,8 @@ Do not commit `config/master.key` to a public repository; instead, put the maste
 Create a source bundle containing the files created by Rails. The following command creates a source bundle named `rails-default.zip`.
 
 ```
-$ cd eb-rails
-$ zip ../rails-default.zip -r * .[^.]* -x@.exclude.lst
+$ cd eb-rails-react
+$ zip ../rails-default.zip -FSr * .[^.]* -x@.exclude.lst
 ```
 
 
