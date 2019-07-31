@@ -5,6 +5,15 @@ This starter kit includes examples of several React UI frameworks.
 
 To deploy any one of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
 
+Example:
+
+```
+$ git checkout framework/mui/onepirate-rails-eb
+$ git merge release/v1
+```
+
+Resolve any merge conflicts.
+
 
 [Material-UI](https://material-ui.com "Material-UI")
 ----------------------------------------------------
