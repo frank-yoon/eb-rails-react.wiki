@@ -34,7 +34,7 @@ https://themes.material-ui.com/themes/onepirate/
 
 
 Deploying to AWS Elastic Beanstalk
-----------------------------------
+==================================
 
 To deploy any one of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
 
