@@ -3,19 +3,6 @@ React UI Frameworks
 
 This starter kit includes examples of several React UI frameworks.
 
-To deploy any one of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
-
-Example:
-
-```
-$ git checkout framework/mui/onepirate-rails-eb
-$ git branch feature/myApp
-$ git checkout feature/myApp
-$ git merge release/v1
-```
-
-Resolve any merge conflicts, commit the changes, bundle the source, and deploy to AWS Elastic Beanstalk.
-
 
 [Material-UI](https://material-ui.com "Material-UI")
 ----------------------------------------------------
@@ -44,3 +31,18 @@ https://themes.material-ui.com/themes/onepirate/
 `$ git checkout framework/grommet`
 
 [Live Preview](http://ebrubyapp-env-grommet.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Grommet")
+
+
+
+To deploy any one of these examples to AWS Elastic Beanstalk, one will first need to do a git merge from _release_ or _master_.
+
+Example:
+
+```
+$ git checkout framework/mui/onepirate-rails-eb
+$ git branch feature/myApp
+$ git checkout feature/myApp
+$ git merge release/v1
+```
+
+Resolve any merge conflicts, commit the changes, bundle the source, and deploy to AWS Elastic Beanstalk.
