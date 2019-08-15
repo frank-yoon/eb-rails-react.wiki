@@ -13,7 +13,7 @@ https://themes.material-ui.com/themes/paperbase/
 
 `$ git checkout framework/mui/paperbase-eb`
 
-[Live Preview](http://ebrubyapp-env-paperbase.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Paperbase")
+[Live Preview on AWS EB](http://ebrubyapp-env-paperbase.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Paperbase")
 
 
 ### Theme: Onepirate
@@ -22,7 +22,7 @@ https://themes.material-ui.com/themes/onepirate/
 
 `$ git checkout framework/mui/onepirate-rails-eb`
 
-[Live Preview](http://ebrubyapp-env-onepirate.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Onepirate")
+[Live Preview on AWS EB](http://elasticbeanstalkrubysampleapp-env-leads.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Onepirate")
 
 
 [Grommet](https://v2.grommet.io "Grommet")
@@ -30,7 +30,7 @@ https://themes.material-ui.com/themes/onepirate/
 
 `$ git checkout framework/grommet`
 
-[Live Preview](http://ebrubyapp-env-grommet.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Grommet")
+[Live Preview on AWS EB](http://ebrubyapp-env-grommet.saus52v4ft.us-east-1.elasticbeanstalk.com/ "Grommet")
 
 
 Deploying to AWS Elastic Beanstalk
